@@ -10478,5 +10478,35 @@
     "valor_base": 70.0,
     "valor_servico": 70.0,
     "valor_cotacao": 70.7
+  },
+  {
+    "id": "20261201114205581084",
+    "data_hora": "01/12/2026 11:42:05",
+    "timestamp": "2026-12-01T11:42:05",
+    "cep_coleta": "08080160",
+    "km_informado": 36.0,
+    "km_total_interno": 72.0,
+    "servico": "Ecommerce",
+    "quantidade_volumes": 1,
+    "volumes": [
+      {
+        "volume": 1,
+        "peso": 3.0,
+        "altura": 30.0,
+        "largura": 10.0,
+        "comprimento": 7.0
+      }
+    ],
+    "peso_total": 3.0,
+    "peso_cubado": 0.35,
+    "peso_considerado": 3.0,
+    "kg_excedentes": 0,
+    "adicional_peso": 0.0,
+    "valor_nf": 790.0,
+    "tipo_veiculo": "Carro de passeio",
+    "regra_calculo": "Moto/Carro",
+    "valor_base": 150.0,
+    "valor_servico": 150.0,
+    "valor_cotacao": 150.0
   }
 ]
