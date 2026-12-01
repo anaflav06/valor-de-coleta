@@ -10508,5 +10508,35 @@
     "valor_base": 150.0,
     "valor_servico": 150.0,
     "valor_cotacao": 150.0
+  },
+  {
+    "id": "20261201130101938673",
+    "data_hora": "01/12/2026 13:01:01",
+    "timestamp": "2026-12-01T13:01:01",
+    "cep_coleta": "09625-080",
+    "km_informado": 10.0,
+    "km_total_interno": 20.0,
+    "servico": "Expresso",
+    "quantidade_volumes": 1,
+    "volumes": [
+      {
+        "volume": 1,
+        "peso": 16.0,
+        "altura": 30.0,
+        "largura": 30.0,
+        "comprimento": 30.0
+      }
+    ],
+    "peso_total": 16.0,
+    "peso_cubado": 4.5,
+    "peso_considerado": 16.0,
+    "kg_excedentes": 6,
+    "adicional_peso": 4.2,
+    "valor_nf": 6726.66,
+    "tipo_veiculo": "Carro de passeio",
+    "regra_calculo": "Moto/Carro",
+    "valor_base": 60.0,
+    "valor_servico": 60.0,
+    "valor_cotacao": 64.2
   }
 ]
