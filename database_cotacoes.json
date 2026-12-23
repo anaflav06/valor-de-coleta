@@ -12759,5 +12759,35 @@
     "valor_base": 60.0,
     "valor_servico": 60.0,
     "valor_cotacao": 60.0
+  },
+  {
+    "id": "20261223203149037077",
+    "data_hora": "23/12/2026 20:31:49",
+    "timestamp": "2026-12-23T20:31:49",
+    "cep_coleta": "09891001",
+    "km_informado": 15.0,
+    "km_total_interno": 30.0,
+    "servico": "Standard",
+    "quantidade_volumes": 1,
+    "volumes": [
+      {
+        "volume": 1,
+        "peso": 120.0,
+        "altura": 100.0,
+        "largura": 95.0,
+        "comprimento": 48.0
+      }
+    ],
+    "peso_total": 120.0,
+    "peso_cubado": 76.0,
+    "peso_considerado": 120.0,
+    "kg_excedentes": 110,
+    "adicional_peso": 77.0,
+    "valor_nf": 29000.0,
+    "tipo_veiculo": "Caminhão",
+    "regra_calculo": "Caminhão",
+    "valor_base": 576.91,
+    "valor_servico": 576.91,
+    "valor_cotacao": 653.91
   }
 ]
